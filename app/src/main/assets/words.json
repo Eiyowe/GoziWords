@@ -1,0 +1,110 @@
+[
+  {
+    "w": "adapt",
+    "p": "/əˈdæpt/",
+    "m": "v. 适应；改编，改写",
+    "lv": 4,
+    "ex": "Students quickly adapt to the interactive reading layout on mobile screens.",
+    "cn": "学生们很快就能适应手机屏幕上的交互式阅读排版。",
+    "a": ""
+  },
+  {
+    "w": "catalyst",
+    "p": "/ˈkætəlɪst/",
+    "m": "n. 催化剂；促进因素",
+    "lv": 4,
+    "ex": "Instant word lookup serves as a catalyst for deeper independent reading.",
+    "cn": "即时点词查词功能是推动深度自主阅读的催化剂。",
+    "a": ""
+  },
+  {
+    "w": "coherent",
+    "p": "/kəʊˈhɪərənt/",
+    "m": "adj. 连贯的，条理清晰的",
+    "lv": 4,
+    "ex": "Organizing ideas into a coherent paragraph improves overall writing clarity.",
+    "cn": "把观点组织成连贯的段落能够提升写作的整体清晰度。",
+    "a": ""
+  },
+  {
+    "w": "collaborate",
+    "p": "/kəˈlæbəreɪt/",
+    "m": "v. 合作，协作",
+    "lv": 4,
+    "ex": "Contributors collaborate across time zones to refine open-source tools.",
+    "cn": "开源贡献者们跨时区协作，不断打磨开源工具。",
+    "a": ""
+  },
+  {
+    "w": "curiosity",
+    "p": "/ˌkjʊəriˈɒsəti/",
+    "m": "n. 好奇心，求知欲",
+    "lv": 4,
+    "ex": "Curiosity encourages learners to explore original essays beyond textbooks.",
+    "cn": "好奇心促使学习者探索课本之外的英文原篇阅读。",
+    "a": ""
+  },
+  {
+    "w": "resilient",
+    "p": "/rɪˈzɪliənt/",
+    "m": "adj. 有韧性的，能迅速恢复的",
+    "lv": 4,
+    "ex": "Consistent daily practice builds a resilient foundation in vocabulary.",
+    "cn": "每日坚持练习能够打下极具韧性的词汇基础。",
+    "a": ""
+  },
+  {
+    "w": "algorithm",
+    "p": "/ˈælɡərɪðəm/",
+    "m": "n. 算法，计算规则",
+    "lv": 6,
+    "ex": "A spaced repetition algorithm schedules reviews right before forgetting occurs.",
+    "cn": "间隔重复算法会在遗忘即将发生前精确安排复习时机。",
+    "a": ""
+  },
+  {
+    "w": "cognitive",
+    "p": "/ˈkɒɡnətɪv/",
+    "m": "adj. 认知的，感知的",
+    "lv": 6,
+    "ex": "Active recall reduces cognitive overload and strengthens long-term retention.",
+    "cn": "主动回忆能减少认知负荷并强化长期记忆保留。",
+    "a": ""
+  },
+  {
+    "w": "eloquent",
+    "p": "/ˈeləkwənt/",
+    "m": "adj. 雄辩的，富有表现力的",
+    "lv": 6,
+    "ex": "Precise verbs make an argument far more eloquent than vague adjectives.",
+    "cn": "精准的动词往往比空泛的形容词更有表达力。",
+    "a": ""
+  },
+  {
+    "w": "paradigm",
+    "p": "/ˈpærədaɪm/",
+    "m": "n. 范式，典范",
+    "lv": 6,
+    "ex": "Local-first architecture offers a clean paradigm for distraction-free study apps.",
+    "cn": "本地优先架构为无干扰学习应用提供了简洁的技术范式。",
+    "a": ""
+  },
+  {
+    "w": "pragmatic",
+    "p": "/præɡˈmætɪk/",
+    "m": "adj. 务实的，实用主义的",
+    "lv": 6,
+    "ex": "Taking a pragmatic approach to review helps balance accuracy and speed.",
+    "cn": "采用务实的复习策略有助于兼顾准确率与速度。",
+    "a": ""
+  },
+  {
+    "w": "sustainable",
+    "p": "/səˈsteɪnəbl/",
+    "m": "adj. 可持续的，可维持的",
+    "lv": 6,
+    "ex": "Small daily goals create a sustainable rhythm for language learning.",
+    "cn": "每天设立小目标能够形成可持续的语言学习节奏。",
+    "a": ""
+  }
+]

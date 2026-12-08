@@ -1,0 +1,201 @@
+[
+  {
+    "id": "demo_cet4_01",
+    "level": 4,
+    "year": 2026,
+    "session": "06",
+    "set": 1,
+    "source": "open-source-demo",
+    "sections": [
+      {
+        "type": "cloze",
+        "title": "Demo Cloze Passage (Sample Dataset)",
+        "directions": "Fill in the blanks by choosing the most suitable word from the sample bank below.",
+        "passage": "Modern language learners often {{26}} their study routines to fit short breaks throughout the day. Rather than memorizing isolated lists, reading short passages driven by genuine {{27}} turns every unfamiliar term into a {{28}} for active memory. When learners write a {{29}} summary of what they read and {{30}} with peers to exchange feedback, progress becomes steady and enjoyable.",
+        "wordBank": [
+          { "key": "A", "word": "adapt" },
+          { "key": "B", "word": "curiosity" },
+          { "key": "C", "word": "catalyst" },
+          { "key": "D", "word": "coherent" },
+          { "key": "E", "word": "collaborate" },
+          { "key": "F", "word": "resilient" },
+          { "key": "G", "word": "pragmatic" }
+        ],
+        "answers": {
+          "26": "A",
+          "27": "B",
+          "28": "C",
+          "29": "D",
+          "30": "E"
+        }
+      },
+      {
+        "type": "matching",
+        "title": "Demo Long-Passage Matching",
+        "directions": "Match each statement below to the corresponding paragraph (A–D).",
+        "passageTitle": "Building Quiet Study Habits in a Busy World",
+        "paragraphs": [
+          {
+            "key": "A",
+            "text": "Short, predictable review windows work far better than occasional marathon sessions. Setting aside fifteen focused minutes after breakfast lets learners adapt without disrupting their entire schedule."
+          },
+          {
+            "key": "B",
+            "text": "Context transforms passive recognition into active recall. Clicking an unknown word inside a sentence reveals how grammar and meaning work together in real writing."
+          },
+          {
+            "key": "C",
+            "text": "Open-source communities show how shared curiosity accelerates improvement. When developers and students collaborate on lightweight tools, clutter fades away and core learning shines."
+          },
+          {
+            "key": "D",
+            "text": "Writing even three sentences a day forces thoughts to become coherent. Honest self-correction turns small mistakes into a resilient habit over several months."
+          }
+        ],
+        "questions": [
+          {
+            "n": 36,
+            "text": "Brief daily sessions help learners fit study naturally into fixed routines.",
+            "answer": "A"
+          },
+          {
+            "n": 37,
+            "text": "Shared open-source projects benefit when users and builders work together.",
+            "answer": "C"
+          },
+          {
+            "n": 38,
+            "text": "Regular short writing practice makes expression clearer and habits stronger.",
+            "answer": "D"
+          }
+        ]
+      },
+      {
+        "type": "mcq",
+        "title": "Demo Careful Reading",
+        "directions": "Read the sample passage carefully and choose the best answer for each question.",
+        "passages": [
+          {
+            "passage": "Many learners believe that memorizing hundreds of isolated words in a single weekend will jump-start fluency. In practice, memory decays rapidly unless words reappear inside meaningful reading.\nWhen readers encounter familiar vocabulary inside natural sentences, each encounter acts as a subtle catalyst that strengthens recall. Keeping the reading interface calm, fast, and free of distractions helps sustain curiosity across weeks.",
+            "questions": [
+              {
+                "n": 46,
+                "text": "Why does cramming isolated word lists over a weekend often fall short?",
+                "options": [
+                  { "key": "A", "text": "Textbooks rarely contain useful everyday vocabulary." },
+                  { "key": "B", "text": "Memory fades quickly without repeated exposure in meaningful context." },
+                  { "key": "C", "text": "Weekend learners spend too much time adjusting screen brightness." },
+                  { "key": "D", "text": "Short sentences are harder to pronounce than long essays." }
+                ],
+                "answer": "B"
+              },
+              {
+                "n": 47,
+                "text": "What role does a calm reading interface play according to the author?",
+                "options": [
+                  { "key": "A", "text": "It replaces the need for practicing writing and translation." },
+                  { "key": "B", "text": "It automatically translates every paragraph into another language." },
+                  { "key": "C", "text": "It helps maintain learner curiosity over a longer period." },
+                  { "key": "D", "text": "It guarantees full marks without regular vocabulary review." }
+                ],
+                "answer": "C"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo_cet6_01",
+    "level": 6,
+    "year": 2026,
+    "session": "06",
+    "set": 1,
+    "source": "open-source-demo",
+    "sections": [
+      {
+        "type": "cloze",
+        "title": "Demo Cloze Passage (Advanced Sample)",
+        "directions": "Select the best word from the bank for each numbered blank.",
+        "passage": "Designing educational software requires shifting away from noisy gamification toward a calmer {{26}}. At the core of effective retention lies a lightweight scheduling {{27}} that respects human {{28}} limits. Rather than chasing unrealistic daily quotas, taking a {{29}} pace ensures a {{30}} routine throughout an entire semester.",
+        "wordBank": [
+          { "key": "A", "word": "paradigm" },
+          { "key": "B", "word": "algorithm" },
+          { "key": "C", "word": "cognitive" },
+          { "key": "D", "word": "pragmatic" },
+          { "key": "E", "word": "sustainable" },
+          { "key": "F", "word": "eloquent" },
+          { "key": "G", "word": "coherent" }
+        ],
+        "answers": {
+          "26": "A",
+          "27": "B",
+          "28": "C",
+          "29": "D",
+          "30": "E"
+        }
+      },
+      {
+        "type": "matching",
+        "title": "Demo Matching (Architecture Note)",
+        "directions": "Match each summary statement to the paragraph where the idea appears.",
+        "passageTitle": "Why Responsive Tools Respect Attention",
+        "paragraphs": [
+          {
+            "key": "A",
+            "text": "Every extra millisecond of UI stutter interrupts cognitive flow. Keeping animations deterministic and local assets pre-indexed gives readers immediate confidence."
+          },
+          {
+            "key": "B",
+            "text": "Spaced repetition works best when grading stays pragmatic. Honest four-level feedback lets the algorithm focus time on genuinely fragile words."
+          },
+          {
+            "key": "C",
+            "text": "Clean typography lets eloquent prose breathe. Separating distraction from substance represents a sustainable design paradigm."
+          }
+        ],
+        "questions": [
+          {
+            "n": 36,
+            "text": "Smooth rendering protects user focus by avoiding jarring delays.",
+            "answer": "A"
+          },
+          {
+            "n": 37,
+            "text": "Honest self-rating helps scheduling logic prioritize difficult items.",
+            "answer": "B"
+          },
+          {
+            "n": 38,
+            "text": "Minimalist visual hierarchy balances clarity with long-term usability.",
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "type": "mcq",
+        "title": "Demo Careful Reading (Advanced Sample)",
+        "directions": "Choose the best answer based on the synthetic sample text.",
+        "passages": [
+          {
+            "passage": "Educational tools often mistake visual complexity for capability. Yet experienced readers prefer responsive layouts where every gesture—swiping a card, tapping an unfamiliar term, or checking a blank—feels immediate and predictable.\nBy keeping the scheduling algorithm transparent and the visual hierarchy understated, software becomes a quiet workspace rather than a noisy feed.",
+            "questions": [
+              {
+                "n": 51,
+                "text": "What do experienced learners value most in a study tool according to the passage?",
+                "options": [
+                  { "key": "A", "text": "Frequent pop-up badges and competitive leaderboards." },
+                  { "key": "B", "text": "Predictable, responsive interactions with minimal visual noise." },
+                  { "key": "C", "text": "Complex menus containing dozens of nested settings." },
+                  { "key": "D", "text": "Long waiting animations between flashcards." }
+                ],
+                "answer": "B"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

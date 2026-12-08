@@ -1,0 +1,17 @@
+# 保留 Gson 序列化模型字段不被 R8 混淆
+-keep class com.goziwords.nativeapp.WordItem { *; }
+-keep class com.goziwords.nativeapp.ReadingPaper { *; }
+-keep class com.goziwords.nativeapp.ReadingSection { *; }
+-keep class com.goziwords.nativeapp.WordBankItem { *; }
+-keep class com.goziwords.nativeapp.MatchParagraph { *; }
+-keep class com.goziwords.nativeapp.MatchQuestion { *; }
+-keep class com.goziwords.nativeapp.McqPassage { *; }
+-keep class com.goziwords.nativeapp.McqQuestion { *; }
+-keep class com.goziwords.nativeapp.McqOption { *; }
+-keep class com.goziwords.nativeapp.WordSm2State { *; }
+-keep class com.goziwords.nativeapp.PaperProgress { *; }
+-keep class com.goziwords.nativeapp.WriteTransPaper { *; }
+-keep class com.goziwords.nativeapp.AiGradeResult { *; }
+-keep class com.goziwords.nativeapp.WriteTransProgress { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

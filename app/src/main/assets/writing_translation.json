@@ -1,0 +1,24 @@
+[
+  {
+    "id": "wt_demo_4_01",
+    "level": 4,
+    "year": 2026,
+    "session": "06",
+    "set": 1,
+    "writingPrompt": "Directions (Sample Prompt): Write a short essay (120–180 words) commenting on how building a consistent daily reading habit helps university students expand their vocabulary and critical thinking.",
+    "writingSample": "Developing a consistent daily reading habit is one of the most practical ways for university students to strengthen both language skills and independent thinking.\n\nUnlike cramming isolated vocabulary lists before an exam, reading a short article every day allows students to encounter words inside authentic sentences. Over time, repeated exposure builds intuition for word choice, tone, and sentence flow. Moreover, engaging with diverse topics—from technology to public policy—encourages students to compare viewpoints rather than accept a single conclusion.\n\nTo keep the habit sustainable, learners should start small, choosing materials matched to their curiosity and reviewing new expressions in context. Gradually, fifteen quiet minutes a day can yield lasting academic confidence.",
+    "translationPrompt": "示例翻译题：近年来，越来越多大学生开始利用开源工具和碎片化时间进行自主学习。通过每天坚持阅读短篇英文文章并在语境中复习生词，学习者不仅提升了词汇量，也逐渐养成了更高效的思考与表达习惯。",
+    "translationSample": "In recent years, a growing number of university students have begun using open-source tools and fragmented pockets of time for self-directed learning. By reading short English articles every day and reviewing unfamiliar words in context, learners not only expand their vocabulary but also gradually develop more effective habits of thinking and expression."
+  },
+  {
+    "id": "wt_demo_6_01",
+    "level": 6,
+    "year": 2026,
+    "session": "06",
+    "set": 1,
+    "writingPrompt": "Directions (Sample Prompt): Write an essay (150–200 words) discussing how open-source collaboration empowers students to design personalized learning tools while respecting digital minimalism.",
+    "writingSample": "Open-source software has reshaped how students approach personal productivity, offering an inviting alternative to cluttered commercial platforms. Rather than passively accepting rigid workflows, learners can inspect how spaced-repetition schedules, reading layouts, and writing feedback pipelines are built and tailor them to real study needs.\n\nEqually valuable is the discipline of digital minimalism. Many well-intentioned study apps overwhelm users with endless notifications and superficial streaks, creating cognitive fatigue. By contrast, a focused open-source workspace prioritizes responsiveness, clear typography, and local data ownership.\n\nWhen engineering craftsmanship serves genuine curiosity, technology steps quietly into the background—giving learners the calm clarity required for deep reading, thoughtful translation, and articulate writing.",
+    "translationPrompt": "示例翻译题：简洁而专注的软件设计理念，正成为现代数字学习工具的重要方向。减少冗余干扰、优化交互流畅度，并让学习者掌控自己的学习节奏与数据，有助于实现更加可持续的长期进步。",
+    "translationSample": "A clean and focused approach to software design is becoming a key direction for modern digital learning tools. Reducing unnecessary distractions, refining interaction smoothness, and empowering learners to control their own pace and data contribute to more sustainable long-term progress."
+  }
+]
