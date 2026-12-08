@@ -73,6 +73,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.asImageBitmap
@@ -81,6 +82,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -2579,34 +2581,21 @@ private fun GoziBrandLogo(
     modifier: Modifier = Modifier
 ) {
     val c = LocalGoziColors.current
-    val fontSp = (height.value * 0.80f).sp
-    Row(
-        modifier = modifier.height(height),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(5.dp)
-    ) {
-        Box(
-            modifier = Modifier
-                .size(height * 0.34f)
-                .clip(CircleShape)
-                .background(c.signal)
+    Box(modifier = modifier, contentAlignment = Alignment.CenterStart) {
+        Image(
+            painter = painterResource(R.drawable.logo_goziwords_wordmark),
+            contentDescription = "GoziWords",
+            contentScale = ContentScale.Fit,
+            colorFilter = ColorFilter.tint(c.textPrimary),
+            modifier = Modifier.height(height)
         )
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(
-                text = "Gozi",
-                fontSize = fontSp,
-                fontWeight = FontWeight.Black,
-                letterSpacing = (-0.6).sp,
-                color = c.textPrimary
-            )
-            Text(
-                text = "Words",
-                fontSize = fontSp,
-                fontWeight = FontWeight.Bold,
-                letterSpacing = (-0.5).sp,
-                color = c.signal
-            )
-        }
+        Image(
+            painter = painterResource(R.drawable.logo_goziwords_accent),
+            contentDescription = null,
+            contentScale = ContentScale.Fit,
+            colorFilter = ColorFilter.tint(c.signal),
+            modifier = Modifier.height(height)
+        )
     }
 }
 

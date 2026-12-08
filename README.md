@@ -5,9 +5,8 @@
 > **开源精简与合规说明**  
 > 本开源版本已移除所有可能涉及第三方版权或个人隐私的内容：
 > - **已剔除**：原完整四六级真题与第三方词库数据，已替换为 100% 原创、无版权负担的最小演示样本（`words.json` / `reading.json` / `writing_translation.json`），克隆后即可直接编译并跑通所有页面。
-> - **已剔除**：原私有品牌位图与桌面图标（已替换为纯矢量图标 `ic_launcher_vector.xml` 与 Compose 排版字标）。
 > - **已剔除**：个人向彩蛋小游戏与真实人物相关内容。
-> - **保留**：全部核心客户端源码、Gradle/R8 配置，以及采用 **CC0 1.0 Public Domain** 协议的 Kenney UI 音效（见 `app/src/main/assets/KENNEY_INTERFACE_SOUNDS_CC0_LICENSE.txt`）。
+> - **保留**：全部核心客户端源码、原创应用图标与字标（`mipmap-*`、`drawable-nodpi/logo_goziwords_*.png`）、Gradle/R8 配置，以及采用 **CC0 1.0 Public Domain** 协议的 Kenney UI 音效（见 `app/src/main/assets/KENNEY_INTERFACE_SOUNDS_CC0_LICENSE.txt`）。
 
 ---
 
@@ -62,7 +61,8 @@ GoziWords_OpenSource/
         │   ├── TtsManager.kt
         │   └── GoziIcons.kt
         └── res/
-            ├── drawable/ic_launcher_vector.xml
+            ├── drawable-nodpi/logo_goziwords_*.png
+            ├── mipmap-*/ic_launcher*
             ├── raw/sfx_*.wav       # Kenney CC0 界面音效
             ├── values/{colors,styles}.xml
             └── xml/file_paths.xml

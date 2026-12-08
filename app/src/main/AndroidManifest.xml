@@ -14,8 +14,8 @@
 
     <application
         android:allowBackup="true"
-        android:icon="@drawable/ic_launcher_vector"
-        android:roundIcon="@drawable/ic_launcher_vector"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:label="GoziWords"
         android:theme="@style/Theme.GoziWords.Native"
         android:hardwareAccelerated="true"
